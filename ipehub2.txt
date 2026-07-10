@@ -1,5 +1,5 @@
-Device001/deviceType,540
-Device001/frontNumber,01379
+Device001/deviceType,579
+Device001/frontNumber,00035
 Module001/Config,active,true
 Module001/Config,sampleRate,1
 Module001/Config/ch00001,active,true
